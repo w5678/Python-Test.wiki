@@ -1,3 +1,3 @@
-1. win10
+win10
 
-2.linux
+linux
